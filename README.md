@@ -4,8 +4,8 @@ Gold-loan and gold-RD management. Made by **Krushnai Technologies** · WhatsApp 
 
 | App | Version | File |
 |---|---|---|
-| Android — Cloud (opens your own Swarna Khata site) | 1.0.3 | [android-cloud/SwarnaKhata-Cloud-1.0.3.apk](android-cloud/SwarnaKhata-Cloud-1.0.3.apk) |
-| Android — On-Prem (works offline on the phone) | 1.0.3 | [android-onprem/SwarnaKhata-OnPrem-1.0.3.apk](android-onprem/SwarnaKhata-OnPrem-1.0.3.apk) |
+| Android — Cloud (opens your own Swarna Khata site) | 1.0.4 | [android-cloud/SwarnaKhata-Cloud-1.0.4.apk](android-cloud/SwarnaKhata-Cloud-1.0.4.apk) |
+| Android — On-Prem (works offline on the phone) | 1.0.4 | [android-onprem/SwarnaKhata-OnPrem-1.0.4.apk](android-onprem/SwarnaKhata-OnPrem-1.0.4.apk) |
 | Windows PC — On-Prem (works offline) | 1.0.0 | [SwarnaKhata-Windows-Setup-1.0.0.exe](https://github.com/som-khade/swarna-khata-downloads/releases/download/windows-1.0.0/SwarnaKhata-Windows-Setup-1.0.0.exe) (177 MB) |
 
 ## Install
