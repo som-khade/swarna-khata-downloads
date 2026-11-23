@@ -2,12 +2,12 @@
   "kind": "swarna-khata-release",
   "product": "CLOUD",
   "package": "com.cpaxtra.swarnakhata.cloud",
-  "versionName": "1.0.4",
-  "versionCode": 4,
+  "versionName": "1.0.5",
+  "versionCode": 5,
   "file": "SwarnaKhata-Cloud-release.apk",
-  "size": 1311588,
-  "sha256": "d343ec1d88c4f9c6482abce0c4f07e303524619dd5faef31ddd1261cdd9c31c5",
+  "size": 1308057,
+  "sha256": "b02c8462c68ad412c4fbbac9d4123cf5db22fc1ef5680cc1e071af65f206d035",
   "certSha256": "0aa3c7960d725d63d74e272a9379db437fa78ace72c81a44bd6df786c49ca306",
   "minified": true,
-  "builtAt": "2026-11-16T10:18:50Z"
+  "builtAt": "2026-11-20T07:04:00Z"
 }

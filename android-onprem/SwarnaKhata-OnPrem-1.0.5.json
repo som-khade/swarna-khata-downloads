@@ -2,12 +2,12 @@
   "kind": "swarna-khata-release",
   "product": "ONPREM",
   "package": "com.cpaxtra.swarnakhata.onprem",
-  "versionName": "1.0.4",
-  "versionCode": 4,
+  "versionName": "1.0.5",
+  "versionCode": 5,
   "file": "SwarnaKhata-OnPrem-release.apk",
-  "size": 58676352,
-  "sha256": "c84c9933bddd6ee1c0ba9005af8b8b7c7a4a6ca6e932d81d4704dcc852de79bd",
+  "size": 58684177,
+  "sha256": "40b6d894bce9da1f3e734f3904c337d1175ba0bd45a8183dc3bf712fb85923a9",
   "certSha256": "0aa3c7960d725d63d74e272a9379db437fa78ace72c81a44bd6df786c49ca306",
   "minified": true,
-  "builtAt": "2026-10-28T06:25:09Z"
+  "builtAt": "2026-11-20T07:04:14Z"
 }
